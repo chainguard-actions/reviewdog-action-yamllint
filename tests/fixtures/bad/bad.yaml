@@ -1,0 +1,7 @@
+---
+key: first
+key: second
+other:   value
+list:
+    - a
+   - b

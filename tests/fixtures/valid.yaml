@@ -1,7 +1,0 @@
----
-name: example
-items:
-  - first
-  - second
-nested:
-  key: value

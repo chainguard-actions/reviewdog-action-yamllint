@@ -26,6 +26,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.26.0 | [`v1.26.0`](https://github.com/chainguard-actions/reviewdog-action-yamllint/tree/v1.26.0) | [`020fba3`](https://github.com/reviewdog/action-yamllint/commit/020fba38ce9fed550c704d933aeeb7d6360f7d47) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-yamllint/blob/v1.26.0/HARDENING.md) |
 | v1.26.1 | [`v1.26.1`](https://github.com/chainguard-actions/reviewdog-action-yamllint/tree/v1.26.1) | [`b2c5cf3`](https://github.com/reviewdog/action-yamllint/commit/b2c5cf322ce44e2ef076279842f3feb41ae92a70) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-yamllint/blob/v1.26.1/HARDENING.md) |
 | v1.26.2 | [`v1.26.2`](https://github.com/chainguard-actions/reviewdog-action-yamllint/tree/v1.26.2) | [`e5db7c3`](https://github.com/reviewdog/action-yamllint/commit/e5db7c3d66cd768d5f96082a8f964f8bdeef9130) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-yamllint/blob/v1.26.2/HARDENING.md) |
+| v1.26.3 | [`v1.26.3`](https://github.com/chainguard-actions/reviewdog-action-yamllint/tree/v1.26.3) | [`c2f70e7`](https://github.com/reviewdog/action-yamllint/commit/c2f70e76ff679ce6e071b134b5f4979678951fad) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-yamllint/blob/v1.26.3/HARDENING.md) |
 
 ## Privacy
 

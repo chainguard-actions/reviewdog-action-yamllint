@@ -1,6 +1,11 @@
 {
   "owner": "reviewdog",
   "repo": "action-yamllint",
-  "version": "",
-  "url": "https://github.com/reviewdog/action-yamllint"
+  "version": "v1.26.4",
+  "commit_sha": "884438037f62a3a1f821cb725a50a08e1e1af9b0",
+  "url": "https://github.com/reviewdog/action-yamllint",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2"
 }
